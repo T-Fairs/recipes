@@ -1,6 +1,6 @@
 # Guacamole
 ## Ingredients
-* avocado
-* lime
-* salt
+* avocado £100
+* lime £200
+* salt £300
 ## Instructions
