@@ -1,8 +1,8 @@
 # Guacamole
 ## Ingredients
-* avocado
-* lime
-* salt
+* Avocado
+* Lime
+* Salt
 ## Instructions
 *remove the stone from the avocado
 *squeeze lime juice
