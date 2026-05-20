@@ -1,6 +1,7 @@
 # Guacamole
 ## Ingredients
-* avocado £100
-* lime £200
-* salt £300
+* avocado
+* lime
+* salt
 ## Instructions
+*remove the stone from the avocado
